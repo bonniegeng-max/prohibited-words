@@ -1,5 +1,7 @@
 # prohibited-words
 
+> 发小红书/公众号怕踩违禁词？prohibited-words 是一个离线违禁词检测工具，纯本地词库 + 扫描脚本，不依赖付费 API，发布前必跑、退出码 0 才发。用法：把内容丢给它扫一遍。
+
 中文内容平台违禁词离线检测（单一真相源）。纯本地词库 + 扫描脚本，不依赖付费 API，覆盖小红书/公众号/抖音的实测限流词 + 通用违禁词 + 广告法红线。发布前必跑，退出码 0 才可发布。
 
 ## 为什么用离线库
@@ -41,3 +43,7 @@ python3 scripts/check_prohibited.py "标题" "正文" "标签"
 ## License
 
 MIT
+
+---
+
+巴扎嘿（AI 实操分享）· 博客：bonnieai.me · 更多 skill：ClawHub @bonniegeng-max

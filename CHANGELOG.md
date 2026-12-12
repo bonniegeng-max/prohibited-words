@@ -2,6 +2,13 @@
 
 All notable changes to this skill will be documented in this file.
 
+## [1.1.0] - 2026-12-12  ✅ 去平台化改名 + 词库补强
+
+- **改名**：`xiaohongshu-prohibited-words` → `prohibited-words`，去平台化，统一小红书/公众号/抖音违禁词检测
+- **词库补强**：补 §5.1 站外链接/置顶评论导流新规（2026-09-18 生效），新增 §五·白 已辟谣词，新增「每周巡检 + 事件驱动」双触发更新机制
+- **文案**：SKILL.md / README / skill-card 全面去平台化；README 补 GEO 答案化开头段 + 统一署名行
+- **弃用**：明确 multi-wordcheck（付费 API）已弃用，统一走本离线库
+
 ## [1.0.3] - 2026-09-19  ✅ 已发布
 
 ### Fixed —— 消灭词库副本，修掉已发生的漂移
