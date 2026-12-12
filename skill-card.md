@@ -1,6 +1,6 @@
 ## Description:
 
-xiaohongshu-prohibited-words is an offline prohibited-word detector for Xiaohongshu posts. It provides a local word list and a zero-dependency Python scanner that flags hard-blocked words before publishing, with an in/out maintenance mechanism to keep the list current without over-blocking.
+prohibited-words is an offline prohibited-word detector for Chinese content platforms (Xiaohongshu, WeChat Official Account, Douyin). It provides a local word list and a zero-dependency Python scanner that flags hard-blocked words before publishing, with an in/out maintenance mechanism to keep the list current without over-blocking.
 
 This skill is ready for commercial/non-commercial use.
 
@@ -14,11 +14,11 @@ MIT
 
 ## Use Case:
 
-Creators and agent users run this skill before publishing Xiaohongshu notes to catch prohibited or sensitive words that could trigger shadow-limiting, takedown, or rejection. It is the single source of truth for the prohibited-word list, shared by free-course-share and xiaohongshu-content-workflow.
+Creators and agent users run this skill before publishing Chinese-platform content (Xiaohongshu notes, WeChat articles, Douyin copy) to catch prohibited or sensitive words that could trigger shadow-limiting, takedown, or rejection. It is the single source of truth for the prohibited-word list, shared by free-course-share, xiaohongshu-content-workflow, and xiaohongshu-preflight-check.
 
 ### Deployment Geography for Use:
 
-China (Xiaohongshu platform)
+China (Xiaohongshu / WeChat Official Account / Douyin platforms)
 
 ## Known Risks and Mitigations:
 
@@ -37,7 +37,7 @@ Mitigation: Cover images must be checked separately for OCR-sensitive words; the
 ## Reference(s):
 
 - [Prohibited word list](references/prohibited-words.md)
-- [ClawHub skill page](https://clawhub.ai/bonniegeng-max/skills/xiaohongshu-prohibited-words)
+- [ClawHub skill page](https://clawhub.ai/bonniegeng-max/skills/prohibited-words)
 
 ## Skill Output:
 
